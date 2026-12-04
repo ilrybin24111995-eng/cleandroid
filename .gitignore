@@ -20,6 +20,7 @@ gradle/gradle-*/
 *.jks
 *.keystore
 keystore.properties
+rustore/credentials.json
 
 # Собранные артефакты
 dist/
