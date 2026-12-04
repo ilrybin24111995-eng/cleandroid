@@ -1,0 +1,27 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# Локальный тулчейн (JDK, Android SDK, Gradle) — не часть репозитория
+tools/
+sdk/
+gradle/*.zip
+gradle/gradle-*/
+
+# Секреты и подписи
+*.jks
+*.keystore
+keystore.properties
+
+# Собранные артефакты
+dist/
+*.apk
+*.aab
